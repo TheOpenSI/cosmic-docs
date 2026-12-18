@@ -59,7 +59,7 @@ Prebuilt binaries are also on the [editorconfig-checker releases page](https://g
 Every push and pull request runs [editorconfig-checker](https://github.com/editorconfig-checker/editorconfig-checker)
 through each repository's `.github/workflows/editorconfig.yml`. It reads that repository's
 `.editorconfig` and `.editorconfig-checker.json`, which lists the paths the checker skips, such as
-`LICENSE`, `CONTRIBUTING` and generated or vendored files.
+`LICENSE`, `CONTRIBUTING.md` and generated or vendored files.
 
 The indentation width (`indent_size`) is applied by your editor; CI checks the indentation style and the regular content rules. Git line endings are also normalised by each repository's `.gitattributes` (`* text=auto eol=lf`).
 
