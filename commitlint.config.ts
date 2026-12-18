@@ -4,9 +4,9 @@ import cosmicPlugin from './.github/scripts/commitlint.plugin';
 
 const Configuration: UserConfig = {
 	extends: ['@commitlint/config-conventional'],
-	helpUrl: 'https://github.com/TheOpenSI/cosmic-docs/blob/dev/docs/conventions/GIT.md',
 	parserPreset: './.github/scripts/commitlint.parser-preset.ts',
 	formatter: './.github/scripts/commitlint.formatter.ts',
+	helpUrl: 'https://github.com/TheOpenSI/cosmic-docs/blob/dev/docs/conventions/GIT.md',
 	plugins: [cosmicPlugin],
 	rules: {
 		// Validates the whole header against the three allowed formats; see GIT.md.

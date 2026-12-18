@@ -9,12 +9,13 @@ on:
 permissions:
   contents: read
 
+env:
+  YARN_NODE_LINKER: node-modules
+  YARN_ENABLE_SCRIPTS: "false"
+
 jobs:
   commitlint:
     runs-on: ubuntu-latest
-    env:
-      YARN_NODE_LINKER: node-modules
-      YARN_ENABLE_SCRIPTS: "false"
     steps:
       - uses: actions/checkout@v4
         with:
