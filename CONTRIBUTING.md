@@ -24,10 +24,4 @@ We will respond in time and close the ticket once it is solved.
 To propose a new section on the documentation page, please raise it in our Slack channel before opening a pull request.
 
 ## Contact
-
-For technical support, please contact:
-1. [Carlos Kuhn](mailto:carlos.kuhn@canberra.edu.au)
-2. [Muntasir Adnan](mailto:adnan.adnan@canberra.edu.au)
-
-For project support, please contact:
-1. [Carlos C. N. Kuhn](mailto:carlos.noschangkuhn@canberra.edu.au)
+For technical or project support, refer to the Contact section in [README.md](README.md), which points to the repository's [CODEOWNERS](CODEOWNERS) file.
